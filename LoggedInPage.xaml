@@ -1,0 +1,13 @@
+﻿<Page
+    x:Class="Lab_Assignment_007.LoggedInPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel Padding="40" HorizontalAlignment="Center">
+
+        <TextBlock x:Name="WelcomeText" FontSize="24" Margin="0,0,0,20"/>
+
+        <Button Content="Logout" Click="Logout_Click" Margin="0,0,0,10"/>
+        <Button Content="Exit App" Click="Exit_Click"/>
+    </StackPanel>
+</Page>
